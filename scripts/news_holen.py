@@ -5,7 +5,18 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-def parse(xml, ort, grenze):
+STAEDTE = {"Hamburg": "Hamburg", "Berlin": "Berlin", "München": "München", "Münchner": "München", "Düsseldorf": "Düsseldorf", "Frankfurt": "Frankfurt am Main", "Köln": "Köln", "Stuttgart": "Stuttgart", "Nürnberg": "Nürnberg", "Leipzig": "Leipzig", "Dresden": "Dresden", "Hannover": "Hannover"}
+# Nur Meldungen mit einem Wort rund ums Essen und Trinken, keine Unglücke und Straftaten
+PASST = re.compile(r"restaurant|gastro|koch|köch|küche|kulinar|gourmet|michelin|stern(e|er)\b|sterne|genuss|genieß|rezept|wein(?!en|t|st)|winzer|café|cafe\b|bistro|brasserie|wirtshaus|gasthof|gasthaus|lokale?\b|bäcker|confiserie|konditor|sushi|labskaus|speise|\bbars?\b|food|feinkost|markthalle|wochenmarkt|gault|eröffnet .*standort", re.I)
+NICHT = re.compile(r"messer|attacke|schläger|verwüst|verletz|gericht (verantworten|ver)|vor gericht|polizei|razzia|überfall|mord|getötet|vergewalt|verschlag|brand\b|hausbrand|feuerwehr|unfall|betrug|ermittl|festgenommen|airbus|lufthansa|shopping|partys|ruine|flücht", re.I)
+def ort_von(t, q):
+    for text in (t, q):
+        for w, o in STAEDTE.items():
+            if re.search(r"\b" + w, text): return o
+    return ""
+def passt(t, q):
+    return bool(PASST.search(t) or "Genuss" in q) and not NICHT.search(t)
+def parse(xml, grenze):
     out = []
     for i in ET.fromstring(xml).findall(".//item"):
         t, l, q = (i.findtext("title") or "").strip(), (i.findtext("link") or "").strip(), (i.findtext("source") or "").strip()
@@ -13,8 +24,8 @@ def parse(xml, ort, grenze):
         except (TypeError, ValueError): continue
         if d.tzinfo is None: d = d.replace(tzinfo=timezone.utc)
         if q and t.endswith(" - " + q): t = t[:-len(q) - 3]
-        if t and l.startswith("http") and d >= grenze:
-            out.append({"titel": re.sub(r"\s+", " ", t)[:200], "quelle": q[:80], "datum": d.isoformat(), "o": ort, "link": l})
+        if t and l.startswith("http") and d >= grenze and passt(t, q):
+            out.append({"titel": re.sub(r"\s+", " ", t)[:200], "quelle": q[:80], "datum": d.isoformat(), "o": ort_von(t, q), "link": l})
     return sorted(out, key=lambda x: x["datum"], reverse=True)
 def main():
     c = json.load(open(f"{B}/quellen.json", encoding="utf-8")); grenze = datetime.now(timezone.utc) - timedelta(days=c["max_alter_tage"])
@@ -22,7 +33,7 @@ def main():
     for f in c["suchen"]:
         u = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": f["suche"] + f" when:{c['max_alter_tage']}d", "hl": "de", "gl": "DE", "ceid": "DE:de"})
         try:
-            with urllib.request.urlopen(u, timeout=25) as r: m = parse(r.read(), f.get("ort", ""), grenze)
+            with urllib.request.urlopen(u, timeout=25) as r: m = parse(r.read(), grenze)
         except Exception as ex: print("  !", f["suche"], ex, file=sys.stderr); continue
         n = 0
         for x in m:
