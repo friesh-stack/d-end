@@ -1,0 +1,11 @@
+{"max_alter_tage":4,"max_pro_suche":6,"suchen":[
+{"suche":"Sternekoch OR Sternerestaurant OR \"Guide Michelin\""},
+{"suche":"Kochbuch Neuerscheinung OR \"Deutscher Kochbuchpreis\""},
+{"suche":"Gourmetfestival OR Weinfest OR Genussmarkt"},
+{"suche":"Restaurant Neueröffnung Hamburg","ort":"Hamburg"},
+{"suche":"Restaurant Neueröffnung Berlin","ort":"Berlin"},
+{"suche":"Restaurant Neueröffnung München","ort":"München"},
+{"suche":"Restaurant Neueröffnung Düsseldorf","ort":"Düsseldorf"},
+{"suche":"Restaurant Neueröffnung Frankfurt","ort":"Frankfurt am Main"},
+{"suche":"Restaurant Neueröffnung Köln","ort":"Köln"},
+{"suche":"Restaurant Neueröffnung Stuttgart","ort":"Stuttgart"}]}

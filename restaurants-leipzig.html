@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Die besten Restaurants in Leipzig</title>
+<link rel="canonical" href="https://d-end.de/restaurants-leipzig.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="Deutsches Gourmet-Portal mit den Sterne-Restaurants Deutschlands nach Städten, einer Karte, Rezepten mit Mengenrechner und Einkaufsliste, Kochbuch-Bestsellern und Gourmet-Events. Besucher wählen eine Stadt, filtern Restaurants und planen ihren Besuch. Burgunderrot und Gold mit großem Tellerfoto. Auch: Restaurantführer, Food-Magazin, Genussportal.">
+<meta name="description" content="3 Sterne-Restaurants in Leipzig mit Adresse und Karte, dazu Bib-Gourmand-Adressen, Rezepte und Gourmet-Events.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body data-stadt="Leipzig">
+<style>
+.hwrap{position:relative;isolation:isolate;overflow:hidden;background:#2a0a14}
+.hbg{position:absolute;top:0;right:0;height:100%;width:72%;object-fit:cover;object-position:60% 40%;z-index:-2}
+.hwrap::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#2a0a14 28%,#2a0a14c0 46%,#2a0a1426 72%,transparent)}
+.hero{min-height:clamp(440px,62vh,620px);display:grid;align-items:center;padding:clamp(28px,5vw,64px) max(5vw,16px);max-width:1340px;margin:0 auto}
+.hero>div{max-width:600px}.hero h1{font-size:clamp(38px,5.6vw,62px);line-height:1.03;margin-bottom:16px}.hero p{font-size:17px;color:#f1dfdc;margin:0 0 20px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px}.stats b{display:block;font:700 32px "Playfair Display",serif;color:var(--accent)}.stats span{font-size:14px;color:#f1dfdc}
+@media(max-width:700px){.hbg{width:100%;height:62%;object-position:62% 50%}.hwrap::before{background:linear-gradient(0deg,#2a0a14 44%,#2a0a14d0 58%,#2a0a1400 84%)}.hero{align-items:end;padding-top:230px}}
+.lands{position:sticky;top:0;z-index:1001;background:var(--bg);border-bottom:1px solid var(--line)}
+.lands .row{display:flex;gap:8px;padding:9px max(5vw,16px);max-width:1340px;margin:0 auto}
+</style>
+<header class="top">
+  <nav class="nav" aria-label="Hauptmenü">
+    <a class="logo" href="#restaurants"><i></i><span><span class="dm">d-<b>end</b>.de</span><small>Eat and Drink</small></span></a>
+    <div class="scroll"><a href="#restaurants">Restaurants</a><a href="#karte">Karte</a><a href="#heute">Heute</a><a href="#rezepte">Rezepte</a><a href="#kochbuecher">Kochbücher</a><a href="#events">Events</a><a href="#maerkte">Märkte</a><a href="#werkstatt">Kochbuch-Werkstatt</a><a href="#gastgeber">Für Gastgeber</a><a href="#mitmachen">Mitmachen</a><a href="#technik">So läuft's</a></div>
+  </nav>
+  <div class="hwrap">
+    <img class="hbg" src="bilder/hero.jpg" alt="Rinderfilet mit gehobeltem Trüffel, grünen Bohnen und Karotte" fetchpriority="high">
+    <div class="hero"><div>
+      <h1 id="h1">Die besten Restaurants in Leipzig</h1>
+      <p id="heroP">3 Sterne-Restaurants der Stadt auf einer Karte. Dazu Rezepte aus den Regionen und die nächsten Gourmet-Events.</p>
+      <div class="acts"><a class="btn gold" href="#restaurants">Restaurants ansehen</a><a class="btn" href="#rezepte">Zu den Rezepten</a></div>
+      <div class="stats"><div><b id="stR">335</b><span>Sterne-Restaurants</span></div><div><b id="stB">144</b><span>Bib-Gourmand-Adressen</span></div><div><b id="stE">16</b><span>Events 2027</span></div></div>
+    </div></div>
+  </div>
+</header>
+<div class="lands"><div class="row scroll" id="stadtBar" role="toolbar" aria-label="Stadt wählen"></div></div>
+<main>
+<style>
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}.filter input{flex:1 1 240px}.filter select{flex:1 1 170px}
+.grp{margin-top:28px}.grp:first-child{margin-top:0}.bhead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px}.bhead h3{font-size:24px}.st{color:#c98508;letter-spacing:2px;margin-right:6px}
+.rl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:10px 20px;list-style:none;margin:0;padding:0}
+.r{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;padding:12px 14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.r:hover{border-color:var(--link)}.r:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.r .nr{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 17px/1 "Playfair Display",serif}
+.r b{display:block;font:700 17px/1.25 "Playfair Display",serif}.r span span{font-size:14px;color:var(--muted)}.r .go{font-size:13px;font-weight:600;color:var(--link)}.r .hw{display:block;color:var(--link)!important;font-weight:600}
+.more{margin-top:14px}
+</style>
+<section class="band alt" id="restaurants"><div class="wrap">
+  <div class="head"><div><h2 id="rH">Die besten Restaurants Deutschlands</h2><p class="muted" id="rP">Nach den Auszeichnungen im Guide Michelin 2026. Innerhalb einer Stufe nach Ort sortiert, es gibt dort keine Reihenfolge.</p></div></div>
+  <div class="kats scroll" id="aBar" role="toolbar" aria-label="Auszeichnung wählen"></div>
+  <div class="filter"><input id="rq" type="search" placeholder="Name, Ort oder Küche suchen" aria-label="Restaurants durchsuchen"><select id="rk" aria-label="Küche"></select><select id="ro" aria-label="Weitere Orte"></select></div>
+  <div id="rOut"><!--LISTE--><div class="grp"><h3>Ein Stern</h3><ul><li><b>Frieda</b>, Menckestraße 48, Leipzig (Kreativ)</li><li><b>Kuultivo</b>, Könneritzstraße 24, Leipzig (Moderne Küche)</li><li><b>Stadtpfeiffer</b>, Augustusplatz 8, Leipzig (Kreativ)</li></ul></div><!--/LISTE--></div>
+  <p class="note">Quelle: Guide Michelin Deutschland 2026, vergeben am 23. Juni 2026. Wir zeigen 335 der 339 Sterne-Restaurants und 144 Bib-Gourmand-Adressen; vier Häuser fehlen noch in unserem Datensatz. Diese Seite gehört nicht zu Michelin. Öffnungszeiten und Schließungen bitte direkt beim Restaurant prüfen.</p>
+  <p class="note" id="stadtLinks"></p>
+</div></section>
+
+<link rel="stylesheet" href="vendor/leaflet.css">
+<style>
+.mbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.dot{width:13px;height:13px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px #0004}
+.mbar .chip[aria-pressed=false]{opacity:.55}
+.mapwrap{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line)}#map{height:min(74vh,620px);min-height:400px;background:#cfdde2;isolation:isolate}
+.mst{position:absolute;left:10px;bottom:26px;z-index:900;max-width:80%;padding:7px 12px;border-radius:10px;background:#2a0a14e6;color:#fff;font-size:13.5px}.mst:empty{display:none}
+.leaflet-popup-content{font:14px/1.45 Inter,sans-serif;margin:12px 14px}.leaflet-popup-content b{font:700 17px/1.2 "Playfair Display",serif}.leaflet-popup-content button{all:unset;cursor:pointer;color:#7d1c39;font-weight:600;text-decoration:underline;padding:6px 0}
+.ort{background:none;border:0;box-shadow:none;font:600 13px Inter,sans-serif;color:#5a3f45}.ort::before{display:none}
+.near{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+</style>
+<section class="band" id="karte"><div class="wrap">
+  <div class="head"><div><h2>Die Genusskarte</h2><p class="muted">Restaurants, Markthallen und Events auf OpenStreetMap. Tippen Sie auf einen Punkt für Adresse und Details.</p></div><button class="btn" id="meBtn" type="button">Mein Standort</button></div>
+  <div class="mbar" id="mBar" role="toolbar" aria-label="Kartenebenen"></div>
+  <div class="mapwrap"><div id="map" role="region" aria-label="Karte der Restaurants, Märkte und Events"></div><div class="mst" id="mSt" role="status"></div></div>
+  <div class="near"><b>Im Kartenausschnitt suchen:</b><span id="nBar" style="display:contents"></span></div>
+  <p class="note">Kartendaten © OpenStreetMap-Mitwirkende (ODbL). Wochenmärkte, Weinläden, Feinkost, Hofläden, Weingüter und Kochschulen werden live aus OpenStreetMap geladen, sobald Sie nah genug an einer Stadt sind.</p>
+</div></section>
+
+<section class="band deep" id="heute"><style>#heute .card{background:#ffffff0f;border-color:#ffffff26}#heute .card .src{color:var(--accent)}#heute .meta{color:#dcc6c6}</style><div class="wrap">
+  <div class="head"><div><h2 id="nH">Neues aus der Gastronomie</h2><p class="muted">Überschrift, Quelle und Link. Den ganzen Artikel lesen Sie beim Original.</p></div></div>
+  <div class="grid" id="nGrid"></div><p class="note" id="nNote"></p>
+</div></section>
+
+<style>
+.rz{padding:0;overflow:hidden;cursor:pointer;text-align:left;font:inherit;gap:0}.rz img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}.rz>span{display:grid;gap:7px;padding:14px 16px 16px}.rz h3{font-size:21px}.rz p{margin:0;font-size:15px;color:var(--muted)}
+.ein{margin-top:26px;padding:18px 20px;border-radius:14px;background:var(--paper)}.ein ul{columns:2 260px;list-style:none;padding:0;margin:12px 0}.ein li label{display:flex;gap:10px;padding:5px 0;break-inside:avoid}.ein input{width:20px;height:20px;min-height:0;flex:none;accent-color:var(--brand)}.ein :checked+span{text-decoration:line-through;opacity:.6}
+</style>
+<section class="band" id="rezepte"><div class="wrap">
+  <div class="head"><div><h2>Rezepte aus den Regionen</h2><p class="muted">Klassiker zum Nachkochen, mit Mengenrechner und Einkaufsliste. Wählen Sie oben eine Stadt, dann steht ihr Gericht vorn.</p></div><a class="btn gold" href="#mitmachen" data-art="Rezept">Eigenes Rezept einreichen</a></div>
+  <div class="kats scroll" id="zBar" role="toolbar" aria-label="Rezeptart wählen"></div>
+  <div class="grid" id="zGrid"></div>
+  <div class="ein" id="ein" hidden><h3>Ihre Einkaufsliste</h3><ul id="einL"></ul><div class="acts"><a class="btn gold" id="einW" target="_blank" rel="noopener">Per WhatsApp senden</a><button class="btn" id="einC" type="button">Kopieren</button><button class="btn" id="einX" type="button">Liste leeren</button></div></div>
+</div></section>
+
+<style>
+.bl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:10px 20px;list-style:none;margin:0;padding:0}
+.bk{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;align-items:start;padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.bk .nr{font:700 30px/1 "Playfair Display",serif;color:var(--link);text-align:center;padding-top:3px}.bk b{display:block;font:700 17px/1.25 "Playfair Display",serif}.bk .sh{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:4px;font-size:14px}.bk .sh a{color:var(--link);font-weight:600;padding:6px 0}
+</style>
+<section class="band alt" id="kochbuecher"><div class="wrap">
+  <div class="head"><div><h2>Die Top 20 der Kochbücher</h2><p class="muted">Die meistverkauften Titel rund ums Kochen, Backen und Trinken in Deutschland.</p></div><p class="muted small" id="bSt"></p></div>
+  <div class="kats scroll" id="bBar" role="toolbar" aria-label="Thema wählen"></div>
+  <ol class="bl" id="bOut"></ol><p class="note" id="bNote"></p>
+</div></section>
+
+<style>
+.ev{display:grid;gap:10px}.e{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 18px;border-radius:14px;border:1px solid var(--line)}
+.e .d{font:700 23px/1.1 "Playfair Display",serif;color:var(--link)}.e .d small{display:block;font:500 13px Inter,sans-serif;color:var(--muted);margin-top:3px}.e p{margin:4px 0 0;font-size:15px}.e .acts{justify-content:flex-end}
+@media(max-width:700px){.e{grid-template-columns:78px minmax(0,1fr);gap:12px;padding:14px}.e .acts{grid-column:2;justify-content:flex-start}}
+</style>
+<section class="band" id="events"><div class="wrap">
+  <div class="head"><div><h2>Gourmet-Events 2027</h2><p class="muted">Festivals, Weinmessen und Genussmärkte in Deutschland. Vorbei ist vorbei: vergangene Termine verschwinden automatisch.</p></div><a class="btn gold" href="#mitmachen" data-art="Event">Event melden</a></div>
+  <div class="kats scroll" id="eBar" role="toolbar" aria-label="Art des Events wählen"></div>
+  <div class="ev" id="eOut"></div><p class="note">Termine aus dem Veranstaltungskalender von DER FEINSCHMECKER und den Messekalendern, Stand 30. Dezember 2026. Bitte vor der Anreise beim Veranstalter prüfen.</p>
+</div></section>
+
+<style>
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.gal figure{flex:0 0 min(80%,350px);margin:0;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:var(--brand);color:#fff}
+.gal img,.gal .ph{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}.gal .ph{display:grid;place-items:center;background:linear-gradient(160deg,#8a2a44,#3b0c1b)}.gal .ph svg{width:40%}
+.gal figcaption{padding:14px 16px 16px;display:grid;gap:5px;font-size:14.5px}.gal h3 small{font:500 14px Inter,sans-serif;color:#f1cf94}.gal figcaption .c{font-size:13px;color:#dcc6c6}
+</style>
+<section class="band alt" id="maerkte"><div class="wrap">
+  <div class="head"><div><h2>Märkte und Hallen für Genießer</h2><p class="muted">Hier kaufen Köche und Feinschmecker ein.</p></div><div class="acts"><button class="btn" id="gP" aria-label="Zurück">‹</button><button class="btn" id="gN" aria-label="Weiter">›</button></div></div>
+  <div class="gal" id="gal" tabindex="0" aria-label="Galerie der Märkte"></div>
+</div></section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}.plan{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff2a}.plan p{margin:0}.plan .btn{margin-top:auto;align-self:flex-start}.plan h3{font-size:22px}
+</style>
+<section class="band deep" id="werkstatt"><div class="wrap">
+  <div class="head"><div><h2>Machen Sie Ihr eigenes Kochbuch</h2><p class="muted">Die Rezepte-Werkstatt unserer Schwesterseite Literarisches Trio macht aus Familienrezepten ein fertiges Buch.</p></div></div>
+  <div class="plans">
+    <div class="plan"><h3>Rezept erstellen</h3><p>Sagen Sie, was im Kühlschrank liegt, oder fotografieren Sie Omas handgeschriebenen Zettel. Die KI schreibt daraus ein Rezept mit Mengen und Zeiten.</p><a class="btn gold" href="https://db2r.de/rezepte.html" target="_blank" rel="noopener">Zur Rezepte-Werkstatt</a></div>
+    <div class="plan"><h3>Kochbuch gestalten</h3><p>Aus allen Rezepten wird ein Kochbuch als Web-Buch zum Teilen oder als PDF zum Drucken und Verschenken.</p><a class="btn gold" href="https://db2r.de/rezepte.html" target="_blank" rel="noopener">Kochbuch beginnen</a></div>
+    <div class="plan"><h3>Kochbuch vorstellen</h3><p>Ihr Kochbuch ist schon erschienen? Zeigen Sie es auf einer eigenen Autorenseite mit Leseprobe und Bestell-Links.</p><a class="btn gold" href="https://db2r.de/autor.html" target="_blank" rel="noopener">Autorenseiten ansehen</a></div>
+  </div>
+</div></section>
+
+<style>#gastgeber .plan{background:var(--paper);border-color:var(--line)}</style>
+<section class="band" id="gastgeber"><div class="wrap">
+  <div class="head"><div><h2>Für Restaurants, Köche und Veranstalter</h2><p class="muted">Werden Sie hier gefunden, auch ohne Stern.</p></div></div>
+  <div class="plans">
+    <div class="plan"><h3>Restaurant eintragen</h3><p class="muted">Name, Adresse, Küche und Link zur Reservierung. Wir prüfen die Angaben und nehmen Ihr Haus dann auf.</p><a class="btn" href="#mitmachen" data-art="Restauranttipp">Restaurant melden</a></div>
+    <div class="plan"><h3>Event ankündigen</h3><p class="muted">Küchenparty, Winzerabend oder Kochkurs: mit Datum, Ort und Ticketlink. Nach der Prüfung steht der Termin im Kalender und auf der Karte.</p><a class="btn" href="#mitmachen" data-art="Event">Event melden</a></div>
+    <div class="plan"><h3>Rezept aus der Profiküche</h3><p class="muted">Zeigen Sie ein Gericht Ihres Hauses zum Nachkochen, mit Foto und Link zu Ihrem Restaurant.</p><a class="btn" href="#mitmachen" data-art="Rezept">Rezept senden</a></div>
+  </div>
+</div></section>
+
+<style>
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:start}@media(max-width:860px){.join{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:14px;padding:clamp(18px,3vw,28px);border-radius:14px;background:var(--bg);border:1px solid var(--line)}label.f{display:grid;gap:6px;font-weight:600;font-size:15px}label.f :is(input,select,textarea){width:100%;font-weight:400}textarea{padding:12px 14px;min-height:130px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}.ck{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:14.5px}.ck input{width:20px;height:20px;min-height:0;accent-color:var(--brand)}#fMsg{margin:0;min-height:1.4em;font-size:15px}
+.join ul{padding-left:20px;display:grid;gap:8px}
+</style>
+<section class="band alt" id="mitmachen"><div class="wrap join">
+  <div><h2>Machen Sie mit</h2><p>Ihr Lieblingslokal fehlt? Sie haben ein Familienrezept oder kennen ein Weinfest, das niemand verpassen sollte? Schreiben Sie uns.</p>
+  <ul><li>Füllen Sie das Formular aus und tippen Sie auf den Knopf.</li><li>Wir prüfen den Beitrag und stellen ihn dann auf die Seite.</li><li id="kMail">Der Kontakt steht im <a href="rechtliches.html#impressum">Impressum</a>.</li></ul></div>
+  <form id="form" novalidate>
+    <div class="two"><label class="f">Was möchten Sie einreichen?<select id="fArt"><option>Restauranttipp</option><option>Rezept</option><option>Event</option><option>Kochbuch</option><option>Korrektur</option></select></label><label class="f">Titel oder Name<input id="fTitel" maxlength="140"></label></div>
+    <div class="two"><label class="f">Ort<input id="fOrt" maxlength="80"></label><label class="f">Link (freiwillig)<input id="fLink" type="url" placeholder="https://" maxlength="300"></label></div>
+    <label class="f">Beschreibung<textarea id="fText" maxlength="3000"></textarea></label>
+    <label class="f">Ihr Name<input id="fName" autocomplete="name" maxlength="80"></label>
+    <label class="ck"><input type="checkbox" id="fOk"><span>Text und Fotos sind von mir, und sie dürfen auf dieser Seite erscheinen.</span></label>
+    <div class="acts"><button class="btn gold" type="submit" id="fS" hidden>E-Mail vorbereiten</button><button class="btn" type="button" id="fC">Text kopieren</button></div><p id="fMsg" role="status"></p>
+  </form>
+</div></section>
+
+<style>.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}.step{border-top:4px solid var(--accent);padding-top:14px}.step p{margin:6px 0 0;color:var(--muted)}</style>
+<section class="band" id="technik"><div class="wrap">
+  <div class="head"><h2>So bleibt die Seite aktuell</h2></div>
+  <div class="steps"><div class="step"><h3>Nachrichten täglich</h3><p>Jeden Morgen sammelt ein Programm die neuen Gastro-Meldungen aus Deutschland und den großen Städten.</p></div><div class="step"><h3>Restaurants jährlich</h3><p>Nach jeder Sterne-Verleihung wird die Liste erneuert. Schließungen tragen wir zwischendurch nach.</p></div><div class="step"><h3>Karte live</h3><p>Märkte, Weinläden und Hofläden kommen direkt aus OpenStreetMap. Fehlt einer, kann ihn dort jeder eintragen.</p></div><div class="step"><h3>Keine Cookies</h3><p>Merkliste und Einkaufsliste bleiben auf Ihrem Gerät. Wir legen kein Profil an.</p></div></div>
+</div></section>
+</main>
+
+<style>
+dialog{width:min(760px,94vw);max-height:90vh;border:0;border-radius:14px;padding:0;background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px #000a}dialog::backdrop{background:#2a0a14c0}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font-size:24px;cursor:pointer;z-index:2}
+.din{padding:24px;display:grid;gap:16px}.din h3{font-size:clamp(25px,5vw,32px);padding-right:44px}.din p{margin:0}.dimg{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.warn{padding:10px 14px;border-radius:12px;background:#e9a42a33;font-weight:600}.zt{list-style:none;padding:0;margin:0}.zt li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}.zt b{text-align:right}
+.por{display:flex;align-items:center;gap:10px;font-weight:600}.por button{width:44px;padding:0;font-size:22px}.din ol{margin:0;padding-left:24px;display:grid;gap:10px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+</style>
+<dialog id="dlg" aria-labelledby="dT"><button class="x" id="dX" aria-label="Schließen">×</button><div id="dIn"></div></dialog>
+
+<footer class="band"><div class="wrap">
+  <div><span class="dm">d-<b>end</b>.de</span><br>Eat and Drink<br>Ein friesh-stack Projekt<br><a href="rechtliches.html#impressum">Impressum</a> · <a href="rechtliches.html#datenschutz">Datenschutz</a> · <a href="rechtliches.html#bilder">Bildnachweise</a></div>
+  <nav aria-label="Schwester-Seiten"><a href="https://db2r.de">Literarisches Trio</a><a href="https://eu-b2r.com">Bücher in Europa</a><a href="https://ostseebnb.de">Ferien an der Ostsee</a><a href="https://myburano.com">Auch in Italien: Burano</a></nav>
+</div></footer>
+
+<script src="vendor/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

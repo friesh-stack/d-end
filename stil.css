@@ -1,0 +1,40 @@
+/* IDEE: Gourmet-Schwester von db2r.de: gleiche Bauform, eigene Farben Burgunder, Leinen und Gold */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#171012);--paper:light-dark(#f6f1ea,#22171a);--ink:light-dark(#23151a,#f1e8e6);--muted:light-dark(#6b575c,#bda9ac);
+--brand:#5a1429;--brand-deep:light-dark(#4a0f21,#2c0a15);--brand-2:light-dark(#f1e2e2,#3a2128);--link:light-dark(#7d1c39,#f0b9c5);--accent:#e9a42a;--line:light-dark(#e2d8d2,#3d2a2f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[hidden]{display:none!important}.nb{white-space:nowrap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.alt{background:var(--paper)}.deep{background:var(--brand-deep);color:#f8f0ea}.deep .muted{color:#dcc6c6}
+.muted{color:var(--muted)}.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#241405}
+:is(.btn,.chip,.x,input,select,textarea,a,button,summary):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.scroll{overflow-x:auto;scrollbar-width:thin}.scroll>*{flex:none}html{scroll-padding-top:76px;scroll-behavior:smooth}
+input,select,textarea{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}.head p{margin:6px 0 0;max-width:42em}
+.chip{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}.chip small{opacity:.75}
+.kats{display:flex;gap:8px;margin-bottom:18px;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:14px;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit}
+.card h3{font-size:19px;line-height:1.25}.card .src{margin-top:auto;font-size:14px;font-weight:600;color:var(--link)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--muted);align-items:center}
+.tag{padding:2px 9px;border-radius:999px;background:var(--brand-2);color:var(--ink);font-weight:600;font-size:13px}
+.note{font-size:13.5px;color:var(--muted);margin:14px 0 0;max-width:80em}.deep .note{color:#dcc6c6}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{background:var(--brand-deep);color:#f8f0ea}
+.top .nav{background:#fff}.nav{display:flex;gap:4px 10px;align-items:center;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{font:700 27px/1 "Playfair Display",serif;margin-right:auto;text-decoration:none;display:flex;gap:9px;align-items:center;color:#111}
+.logo i{width:10px;height:24px;background:#e6007e;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}.dm b{color:#e6007e;font-weight:700}
+.logo small{display:block;font:600 14px/1.2 Inter,sans-serif;color:#111;margin-top:5px}
+.nav .scroll{display:flex;gap:2px;scrollbar-width:none}.nav .scroll a{padding:11px 11px;border-radius:10px;text-decoration:none;font-size:15px;color:#2b1a20}.nav .scroll a:hover{background:#fde6f2}
+@media(max-width:900px){.nav .scroll{flex:1 1 100%;margin:0 -8px}}
+footer{background:var(--brand-deep);color:#dcc6c6;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between}
+footer a{color:#fff}footer b{font:700 18px "Playfair Display",serif;color:#fff}footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+footer .dm{display:inline-block;background:#fff;color:#111;font:700 22px/1 "Playfair Display",serif;padding:8px 12px 10px;border-radius:10px;margin-bottom:6px}footer .dm b{font:inherit;color:#e6007e}

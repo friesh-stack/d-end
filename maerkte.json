@@ -1,0 +1,10 @@
+{"maerkte":[
+{"n":"Viktualienmarkt","o":"München","lat":48.1351,"lon":11.5763,"b":"viktualienmarkt","f":"Wikiolo, CC BY-SA 3.0","w":"https://de.wikipedia.org/wiki/Viktualienmarkt","d":"Ständiger Lebensmittelmarkt mitten in der Altstadt, mit Biergarten."},
+{"n":"Markthalle Neun","o":"Berlin","lat":52.5021,"lon":13.4317,"b":"markthalle-neun","f":"Jörg Zägel, CC BY-SA 3.0","w":"https://de.wikipedia.org/wiki/Markthalle_IX","d":"Historische Halle in Kreuzberg mit Wochenmarkt und Street Food."},
+{"n":"KaDeWe Feinschmeckeretage","o":"Berlin","lat":52.5017,"lon":13.3411,"b":"kadewe","f":"Jörg Zägel, CC BY-SA 3.0","w":"https://de.wikipedia.org/wiki/Kaufhaus_des_Westens","d":"Feinkost und Theken in der sechsten Etage des Warenhauses."},
+{"n":"Markthalle Stuttgart","o":"Stuttgart","lat":48.7762,"lon":9.1795,"b":"markthalle-stuttgart","f":"MSeses, CC BY-SA 3.0","w":"https://de.wikipedia.org/wiki/Markthalle_Stuttgart","d":"Jugendstilhalle am Alten Schloss mit internationaler Feinkost."},
+{"n":"Carlsplatz","o":"Düsseldorf","lat":51.2238,"lon":6.7736,"b":"carlsplatz","f":"Pixelcrew, CC BY-SA 3.0","w":"https://de.wikipedia.org/wiki/Carlsplatz","d":"Fester Wochenmarkt zwischen Altstadt und Carlstadt."},
+{"n":"Kleinmarkthalle","o":"Frankfurt am Main","lat":50.1128,"lon":8.6839,"w":"https://de.wikipedia.org/wiki/Kleinmarkthalle_Frankfurt","d":"Markthalle in der Innenstadt, bekannt für Grüne-Soße-Kräuter und Wurst."},
+{"n":"Isemarkt","o":"Hamburg","lat":53.5814,"lon":9.9826,"w":"https://de.wikipedia.org/wiki/Isemarkt","d":"Langer Wochenmarkt unter dem Hochbahnviadukt."},
+{"n":"Fischmarkt","o":"Hamburg","lat":53.5446,"lon":9.9516,"w":"https://de.wikipedia.org/wiki/Hamburger_Fischmarkt","d":"Sonntagmorgens an der Elbe in St. Pauli."}
+]}
