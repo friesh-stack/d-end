@@ -103,7 +103,10 @@ async function suchNah(i, b) {
   $$("#nBar .chip").forEach(x => x.setAttribute("aria-pressed", x === b)); NAH.clearLayers(); mst(NAHE[i][0] + " werden gesucht …");
   const g = MAP.getBounds(), bb = [g.getSouth(), g.getWest(), g.getNorth(), g.getEast()].map(x => x.toFixed(4)).join(",");
   try {
-    const r = await fetch("https://overpass-api.de/api/interpreter?data=" + encodeURIComponent(`[out:json][timeout:25];nwr${NAHE[i][1]}(${bb});out center tags 400;`)); if (!r.ok) throw 0;
+    const frage = "?data=" + encodeURIComponent(`[out:json][timeout:25];nwr${NAHE[i][1]}(${bb});out center tags 400;`);
+    let r = null;
+    for (const s of ["overpass-api.de", "overpass.private.coffee"]) { try { r = await fetch(`https://${s}/api/interpreter${frage}`); if (r.ok) break; } catch (e) { r = null; } }
+    if (!r?.ok) throw 0;
     const l = ((await r.json()).elements || []).map(e => ({ lat: e.lat ?? e.center?.lat, lon: e.lon ?? e.center?.lon, t: e.tags || {} })).filter(p => p.lat != null);
     l.forEach(p => { const w = url(p.t.website || p.t["contact:website"]); punkt(p, "#0f8a7d", 7, `<b>${esc(p.t.name || NAHE[i][0])}</b><br>${esc([p.t["addr:street"], p.t["addr:housenumber"]].filter(Boolean).join(" "))}${p.t.opening_hours ? "<br>" + esc(p.t.opening_hours) : ""}${w ? `<br><a href="${w}" target="_blank" rel="noopener">Webseite</a>` : ""}`).addTo(NAH); });
     mst(l.length ? `${l.length} Treffer: ${NAHE[i][0]}` : `Keine ${NAHE[i][0]} in diesem Ausschnitt eingetragen.`);
