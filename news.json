@@ -1,26 +1,47 @@
 {
- "aktualisiert": "2027-01-01T13:06:40.510051+00:00",
+ "aktualisiert": "2027-01-02T11:43:15.249634+00:00",
  "meldungen": [
   {
-   "titel": "Deutsches Sternerestaurant steht weltweit auf Platz 4 – und ist zu Hause unbekannt",
-   "quelle": "WirtschaftsWoche",
-   "datum": "2027-01-01T11:47:24+00:00",
+   "titel": "Hanau bekommt seine erste Weinmeile: Winzer erobern die Innenstadt und die Altstadt",
+   "quelle": "KINZIG.NEWS",
+   "datum": "2027-01-02T10:00:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVTFIZk1sZDhjTmVOVDNkYVZ4eHVvc2drS21zMHlxWEU5Q0Fmb1doNUNVR05MUUlBaXhYMk92R1ZhNlpOWTd6QXpEZnA5RTY0THBvcmNGZmtCWWFPTWNCdVVkU0JNX1FkT0dQYnpEakUxQXg5ZUtWLWxvNTF4MDhXWEpxNUI3OW5rSEdEbXhiNF96WXJjN25jeWxOdVhjdjZheGdEcVV4TzRTaXdTMV9DNzlYMzZwS0U4bG1QdGhnTnNKcG9sOWpNWA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTlFMSXJXcDlwSS16RldCMVM3b1VCMmZsdkM0OWtkZHo3SjhLMmx0WlBKNlY2MDBOMWxldUgyRnM4THBaeURXWFhXUEFSWVJCQmhRTmlYNm4tZ045SGhJcW9tcjdqQkxIQ2t5QTAyZWFuZTFiQXdGVHhVM3M0WngwMWZYaVBXMlNuQk1qX0hVZjBoTWhhQndYdHkzTjhfVjFrZUc1QzhRRXNwUUxW0gG4AUFVX3lxTFAzWUFBTzRsaGpTdTJmUnUtc0l2aWs5UE1jRzJOSnBJVjZRbkRsc3ZndmgwbUcwVktvR1M2T0xuWVpqbzBCODJOSmhqRGV0STBySEZCMXJEQzZQYWxUQUNhbWMyUFZJaWk0X0dNVzlGV0lkWkNTVlNzOTEya0lvZl9obmlIQllWN0ZCcU0yR1kzXzVaUHZsa080N1MyMXNyMmthTW4yZDRzWE05YWMzdXpsblZ1cEhPYmI?oc=5"
   },
   {
-   "titel": "Fusion-Küche: In Bielefeld-Sennestadt eröffnet ein neues Sushi-Restaurant",
+   "titel": "Essen in Oranienburg: Restaurant und Bäcker – zwei Neueröffnungen und ein Geheimnis",
+   "quelle": "MOZ.de",
+   "datum": "2027-01-02T07:20:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSjBRMW5fLUJGRDdqT1BsYTFiM3FIb3dCUU1uenMzNUQtU2lUSnBWbDRSV3c1NGpPUkVObHVtM2VXZ3VyVFRHZlU1bXJ2M2lJYm5nUFl6aktuMEpQTEdGUlA2b0I3VEQxUGdZR0d0S05VUDFqMmdzN1JRdU1wWnd4d0JLdVpPLWhaaGR4SVRxMWhqVURJR01yMmE2YnR2SkZQdEM1ckM4WU9iaGdiMHhQcnFwN3ZYaVdndlF2VFJfbUZaNXU0ZTBRZXNjVTFjUzkw?oc=5"
+  },
+  {
+   "titel": "Sternekoch weg: Haubentaucher in Rottach-Egern sucht neue Betreiber",
+   "quelle": "Merkur.de",
+   "datum": "2027-01-02T06:20:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVhWNVlEdWFRYTVEYkl3YWl4ODBYTjd6WHFrTm41LWxNTllYNnNIRGdsWHVNQlZqckpDeG5KSWREWm1HcGF6TzBRLXRXaTZHN0wxdGNIbnl4VUFtMVJNWWV3VWtFUGEtN2l0YTU3M2JpeWRNSWNvWmVMNHNxUUN5M1h0TkluYlpqZDZld2VWZjNKeEtxeE5IWkhOenJ0LTFJWm5DQVNCV0YxM1FKRU5TSENNVGRWa216aEc3U1BsbzZmMHFOYnZvLW9aM1ZHSEhTbHNKUFp1N0hPM1ZTZUNYTlY0RHA?oc=5"
+  },
+  {
+   "titel": "Standler gesucht: Genussmärkte gehen in Niederwaldkirchen in die nächste Runde",
+   "quelle": "MeinBezirk.at",
+   "datum": "2027-01-02T05:00:07+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGdBT0tVZHRpN1VxSzlrc3NuNlZJNjhZWUs0aU5BOUJSbGZvRURZX2RkeE5XNUlqazBlRDFRQUtDRlRRQ2drX1BIYjVfNzVHQmNMWVprWGdMTkx2TGJEV3o2U04yOUM2emxXZ2hJVGYtcGxaSGFjbUZNVUtxVG9fVjlQM1QyWWpCWS14dWI1MVRUSTNTNEdKYUthTXFncm5fV3lOSG5jU2daT2pQa0JsSV9kUUliWmc?oc=5"
+  },
+  {
+   "titel": "Steirereck: Drei Michelin-Sterne im Wiener Stadtpark in Wien",
+   "quelle": "Kleine Zeitung",
+   "datum": "2027-01-01T19:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGJrd1M2TnY0OVE2QVRsXzQ2TkVuV0N4SGZ6aFhEamx3eHNpQmIwaFJMMHQwVEZiOWpGYUJnNkJfNXpoX1Y0cWNDMVAxS25hY0dWc1F1MWhYYW5INElCbkZFeTRtX0F6eUtEclhRdUdrZzJ2Y0ZXUjB4cjdEcjdSTWJtbllqNG56QWhPUHlNUFpNV2V4cVBmdnlEdDk0SjZuUjFDNi14cWpWOVRwa096V2VnSQ?oc=5"
+  },
+  {
+   "titel": "Fusion: In Bielefeld-Sennestadt eröffnet ein neues Sushi-Restaurant",
    "quelle": "Neue Westfälische",
    "datum": "2027-01-01T11:40:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNemJ5MFBIMHhJc2NGT2tWdGxBblcxSTdhUm5La1JIanpsT2h1WGZmdzNjbU9MMTBCTjFhVk5JMWttLUxtSmJOY19YZnZVSk1FOGtuSGZvZHNPdmpnV0dhQXZpY3ZmUDJCNk1STlJpeUhZR29yTFpZbE5NVVJYTHJoTGdCV0t0N3VHWXpyaXlXc0l6d3VVNzcwbDlPR09mRmVRZGZ3dDVMWDZ2Yk5LajVYSGE3Vy1PU2NBYTBXVkM2WXVXcWthbU9zYlMyQjZrdw?oc=5"
-  },
-  {
-   "titel": "11 Top-Restaurants im Saarland: Ohne Stern, aber vom Guide Michelin empfohlen",
-   "quelle": "SOL.DE",
-   "datum": "2027-01-01T10:43:06+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUN0Tm1zQW1pbnFROHl6bkl2WEhmeGZaaGdrcmxWVk5qcVUxVEJYank5MElOZVA3OE1UYUJJMllpY1RkbjJqLVBjS1M5c05UNFpNekFXMzZIMjBpc0h5eVVSRkJKdEE3TlJYRnhxQy10WmprcHlWLTFkSkpPWFAycXhHd21aVzJyOTJCT1FJdS1hZTZjWEdSQnFrYkd5TklTUlh5bXlJaW14aVRhWWZmVXNyaHl3dm53UGZWaE5n?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMklCRFlPeUdDdGttOTZTTWtiTGRNbko3SnVlS0NZc0tfQnNGd3VINkRfV2VXdjlFeU1zMzlKYWpYU0pBekVtdnRIRkhNSDJIbS1ubXhTWVQzZmxad1hpTHhLQlZfNkJxZHo3aWhXTjZmR2d1SXBJeGFLbm41N0Q4YWVDVjBsRGR5Y0IxTk54bzdXbm9zRXR5ZW8xOVFsUG0yWHZnd1RVZ2luRERtWXY2RzVHSXZTb0YxTE9FamJKX3RhbWRr?oc=5"
   },
   {
    "titel": "Landkreis Haßberge: Ob Handwerk, Kulinarik oder Musik: Das sind 13 große Veranstaltungen im Haßbergkreis 2027",
@@ -44,6 +65,13 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeF9nVllRak1rZmNDQjU1SmgybHVGM2F1MW1lOWRaZVBRcUhLUkdRWk5pUkEwcm41RFJoem9UX3BVNTBFNGNTdVI1TnhDdkx6QTVXOXZOcnVQc2k2aDNlNVNzX1hSOEdwMzRtOFM2Vkx1NV81SjZxeEh3VFhjYkJkdFlrcl90eVIweGtlS29rb0hmcmp4VmlIZVA0dkZFa3g4ODBEVWtkdE1YQWhtbnRZYUhTVG8?oc=5"
   },
   {
+   "titel": "Katzencafés und brasilianische Restaurants sind in Deutschland gefragt",
+   "quelle": "Gourmet Report",
+   "datum": "2027-01-01T08:09:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaklnV04tOFgzS1N6QXo0VkxHRG8zN3RsOUJnaFZhNnVWaksxcmdZX3JxdEp0d2p5ZDNQNnQxRlZHTzM0Y2xndG5ZemZIOGc1V0RXQlYxRktDTmZyYnFweEExOGNSczFVWXV2dksxLW92MlE3Q0JGR3MzM3l2WjBOY1ZhaXg5SFN0WnVGc040OGRTdkxXTkVyQ0VucEZ2R0RZa2VhZ2tJdlFQUWFmSnJSUXZ2R0hqVUXSAbcBQVVfeXFMT2pJZ1dOLThYM0tTekF6NFZMR0RvMzd0bDlCZ2hWYTZ1VmpLMXJnWV9ycXRKdHdqeWQzUDZ0MUZWR08zNGNsZ3RuWXpmSDhnNVdEV0JWMUZLQ05mcmJxcHhBMThjUnMxVVl1dnZLMS1vdjJRN0NCRkdzMzN5dlowTmNWYWl4OUhTdFp1RnNONDhkU3ZMV05FckNFbnBGdkdEWWtlYWdrSXZRUFFhZkpyUlF2dkdIalVF?oc=5"
+  },
+  {
    "titel": "Michelin Keys 2026: Die 20 besten Hotels in Baden-Württemberg laut Guide-Michelin",
    "quelle": "ka-news",
    "datum": "2027-01-01T05:18:53+00:00",
@@ -51,9 +79,16 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV1oyVXdZOGhoeWNTR1FQWkN1dU8zekdoeHRXVEd0bGRPdzJtaE1fYnQtVmtGdUNwaW8xNUZUNjlTODUwRFZlQ05ybGgzT0Nwc2FpNkVtbFZFRDNuaWZHUE9uRDhMZ0pBMnYxZm8yVmswMzJ0Tm42UjFwYmtyUDZIYUl0c2hpN3hrcllGak9HelFRazhMZFBYT2V1bzIyaWNmN2paeUxVbzBINjZoSzBOSGw3SEk5RHplX0VWRjNDS0oxWS16U1dvdk84VHBUQQ?oc=5"
   },
   {
+   "titel": "Soljanka nach DDR-Rezept von Lily-May",
+   "quelle": "Chefkoch",
+   "datum": "2027-01-01T04:31:40+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeVZldmlKTWJMN0g3VnR4Q3VpM2J1dC04WHNhVlFsNEVud3NJWVJJUjcxYVdXQk9iS2NQNXhXOVFDeEhxX3pqOW5HOVR2Sl9mZlNDR01EOF9oeFBrRUZLMlA5ZnotSURZQk9ZZmRydkNHTF9FMllhRWVESzA0bUYxaEZHeGQ?oc=5"
+  },
+  {
    "titel": "Genussfrühling: Südtiroler Speck & Südtiroler Apfel erleben",
    "quelle": "Allgemeine Zeitung",
-   "datum": "2026-12-31T23:01:54+00:00",
+   "datum": "2026-12-31T23:02:23+00:00",
    "o": "",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb3dMb1QxUS1OWFc3U1lHZmI2c2VTeE1LdkpoMjhFN2ViVXpPSlNxMzBzRDZLVmFZemJ6Q1g5VzBld1draGJyazYteVpLYjc4dmVVQ1QzOFdBYndCd0RsQmtSNWsya0N3UVhtVC12eWFqem1XYjQzT2JpWE54SWJtTGtMUExWYWJQTjZoTWpCdnhzVlprclBtbXo2Y1hvamVKcFNFNkZaN2l0UEFDVTJua2hlQ3g2MXR5OVBDaVE4XzN2YXE0UXZ3SVYwZzQ3bU5CdklGYXQteVJfb1YtVWlNeXBvemt2cUZyUXlsMVdMUnRwODJtVkVhNVI4OVQ?oc=5"
   },
@@ -114,27 +149,6 @@
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGNPYjc3enhNS2xad29xaDdZbTcxSHFYOHNCRDVHZDBTU0Y5VWptdjNtNFVJSFBCTWhqODV0UHdMUEprY21VUUZNS2xHdlVLYTVpTGJBWmhyZ2tqUVA3c1dnUXJyUVlzVDZiYjlGYVFMVTU5WEt5bUxQMGRzelBObEFwd0gxbmN5T1JaQlJtY1VBaExLQVdyTW5nLXpldTBoVTg0ZnZQdE1XN19SNERMc1pydDNPNWwxSzlMbzJxekhXLWVvekNVWml4dTNYZGpETXJheXFTWnJWZw?oc=5"
   },
   {
-   "titel": "Confiserie Walter: Berliner Tradition in modernem Gewand",
-   "quelle": "Berliner Morgenpost",
-   "datum": "2026-12-31T10:00:00+00:00",
-   "o": "Berlin",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmVuc3AteGtocTVVaWx1S2ZJbUtMcW8xV1JIdmNhTkZ0TUFZalNYLUtkb0JnOVhqVDM1Q1hGVFRSbzRockUyNk1GQ3JSZXdiQmRSOG5vb1B4MVcwUGNtQjE1VEQ5UTRMcE9jck1MRXNKY0QtY3pVU19ERWp4TW9vVXFGN1JlNnFFZ01CMTB4cEp6ZGhVRmdyWlR6M2FpSmw0SUlLZy1OWHhnSm9iRDZmekpHWGQxZw?oc=5"
-  },
-  {
-   "titel": "Mehrwertsteuer im Restaurant: Warum eine Erhöhung für Wirte „fatal“ wäre",
-   "quelle": "WAZ",
-   "datum": "2026-12-31T09:33:01+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDc0NHI0c1g0Mkp0U0pKUnRkdVhzQmZBUWVVUDViRHRXZC1xMndCNUItb3VPY3UyLUFYZENuYzBvSzAybWdZczlZZ25hUkRrc0JrSW9Wekl3aXZXRDNWVmxNcVdGeDhPby1KbHFuUzJ2VUtQQVFqcFV6V25UYWxhVmZ5NDBMMjlzNi1ZYTVXUnNGYWhfN0tTQXNfSUpKVWZWUzlicFpmc2JPYjRsOG85eEo5WmZ1UHc?oc=5"
-  },
-  {
-   "titel": "Preise im Sternerestaurant – ab 25 €/Menü geht es los",
-   "quelle": "Gourmet Report",
-   "datum": "2026-12-31T08:27:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHNpVHNtQmR3dDVEWFpYdEdYbzh1SlFHWlJHZGg1NFQ1U19GbV9mTkZKV1NBZXRXakw5NXpsM2FzLW5jSm4zRDh5aldCUTVVUzhIUllvWTdUQWJwUHhrc25oT0RDX25DM0RBTEQ5X19lODRUblVXcFg4MldSdW1QaEhNM1VBS3R3R1VHWHFjdGlqTUItRWlVNnhtc1VGZ2fSAZ8BQVVfeXFMTXhzaVRzbUJkd3Q1RFhaWHRHWG84dUpRR1pSR2RoNTRUNVNfRm1fZk5GSldTQWV0V2pMOTV6bDNhcy1uY0puM0Q4eWpXQlE1VVM4SFJZb1k3VEFicFB4a3NuaE9EQ19uQzNEQUxEOV9fZTg0VG5VV3BYODJXUnVtUGhITTNVQUt0d0dVR1hxY3Rpak1CLUVpVTZ4bXNVRmdn?oc=5"
-  },
-  {
    "titel": "Die besten Fisch- und Seafood-Restaurants in Baden-Württemberg",
    "quelle": "ka-news",
    "datum": "2026-12-31T05:09:56+00:00",
@@ -163,13 +177,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RT2JHY1BMaFE5SFlSaXJLRFhFcnVGVWVlYzktZ0l6M1ZmY1RSRWswamlIV3BIZmdKTjl0X1MxUHZjTXhNYnRiOUNwR2N4SzA2Q2JnblRBLVFweGVoQWJFQ2pvWXAtZmNCX1JXQ2ZHa1hpQQ?oc=5"
   },
   {
-   "titel": "Weihnachtsmarkt-Rezepte zum Nachkochen: Herzhafte Leckereien und süße Versuchungen",
-   "quelle": "SWR",
-   "datum": "2026-12-30T13:28:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYlA1MzZycldKOGxKZHhXNHJnS0xvbmVzeGdvRS0zaWN1MnhZcHdCSV9OMWVCSXBfUEpLNjVjb0l2aWY0WjZPTGpIbkd3LWtUNzRGX3BKbHhxbUZ4dWtucUFNaFBfb0Y1emJyWDhIYVZQd0g5YU9FQWVWcUEwNHVtNWF1MmZvd0Q3dWh3djQtb3hXSFNEblJBUDNpUEVZMDNvYXVN?oc=5"
-  },
-  {
    "titel": "Neueröffnungen, Schließungen, Trends und Hypes - das war das Gastro-Jahr 2026 in Düsseldorf",
    "quelle": "RP Online",
    "datum": "2026-12-30T12:58:00+00:00",
@@ -191,6 +198,13 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTWVjSGpzU200OWhTWGVacDFFQmpwSElVTnNDaDgydkU3QW9BT2g2bzlsWmVHTVphNWMzeVlfVjlseFNvT2xmdVlKWE4wVnpjUFBEQ29YRTNhdmNjbVZhdGpLUHNhTWd0b293Y1Jab2gwbkJ4bkRiUjJaLVZqaXJzT3pHNFNEY3R2WTBoR1dRdEFPdGd6c3NqQVRFcmtuajdLcjBjSE9BbGM2cHBzT21sU1ZtSTNkZHRNcGltallBU1pjMWlwUjM0TEJiUHFyZFE?oc=5"
   },
   {
+   "titel": "Die wichtigsten Weinlesefeste Chiles 2027 und wo sie stattfinden",
+   "quelle": "Chile Travel",
+   "datum": "2026-12-30T08:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTh6OWV6Z2syNFpoeF9Va2FvYUpvM0FLSW4teHJfV2t1dnZEREZBSlVfTEplVjJ3dzJEUFpOVGNGZmVNcjBFVGh1UXkwZjZMeHpxcFVBYzBjdW1TbDFoR3NCZXJUMjhUT0VYU0N0M3pvOFdPX3RYU1Y2Wm9pMTh6S3lYckdDRjlKRTlCOHh2eHBSMFg4UXZ2RUNKNHRySXFoYUNV?oc=5"
+  },
+  {
    "titel": "Nach fast 50 Jahren Strandcafé: Im Nordend öffnet das Buttergelb – Inhaber sind keine Unbekannten",
    "quelle": "Frankfurter Rundschau",
    "datum": "2026-12-30T07:42:19+00:00",
@@ -205,11 +219,11 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMXA2aktwUWhpMXk2eVptblVaTmNGUGIzNlpMU2tuUmhYblo4QzVFSV9ZSE9FQkRxMXluYmtudDZEMkN1R0YtdWxKalRqYXVEN3Z5ekN1b3dFLTBLT0RmcEZUOXlCSmZMNTZfREFzcnl1b2p3MVNrc3FWOUlkdXhGX1BZalFwSkRQRzFUbkNkc1VSekpzc0VCR0dyR25CVXh3eUZ0bWctektnR2JDb2FjYnFGWHcwYzhnNmloZUpjYTVObzNqakNqaFF0WlIwd3RXVTdWdzhn?oc=5"
   },
   {
-   "titel": "Veranstaltungs-Highlights im September: Weinfeste, Motorsport, Ballontage und Schängelmarkt",
-   "quelle": "SWR",
-   "datum": "2026-12-29T23:00:00+00:00",
+   "titel": "Bier bei McDonald's? Warum die Fast-Food-Kette bei ihrem Deutschlandstart 1971 eine Ausnahme machte",
+   "quelle": "Joyn",
+   "datum": "2026-12-29T15:56:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlR3dGNSdWV5UUZJUVJJNWYtRVpRbElOdlhrTHFPSFAzMWRxX3g5UFlWVnhuSzhqRWlNWnpRM3k5Uy1aemJDbEJDOGtyRjh3MWZ0amVsTjZLZ19JUlFobmFTX29pQ0xxNU5GTWp0RDVmSW5IbC1FcXFobUR4SnJsdHBxemYyU0dFa090bmY2THc0andvZzNxUTBUcVpTUHF4bTZQUUlaSndEVG0ybER3?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDdfeGhlQkM0cWFDTTFIdU4zc04tMUF6LS1CeEFIakh4X19WYXMxd2V4Ym05R2h6VDdTb3d6NnB0ODMxazVXUnBXTEhIa2RYNmpJSzJnVzR2dmgtU29vbXQ5YUlOS0Rzcy1WbjZfMUZ5c3J0bV9DS09UdVdFQnpGV1BMbGNfUmJSZW5UZUljUGxnc3Jkd2tPcFJkTzNmUQ?oc=5"
   },
   {
    "titel": "Restaurants in Taiwan und Düsseldorf: Warum Thomas Bühner trotzdem in Osnabrück bleibt",
@@ -217,20 +231,6 @@
    "datum": "2026-12-29T13:10:00+00:00",
    "o": "Düsseldorf",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnI3NmJDZWhiOEE0XzhrSS1lNEJCQkJVbEh5N3JEYWY2cVhBU3RRVUtpNkNSMVpvRnhrbWE2cElBbFRfQ28xZktucW9iZ2lRZnRrYnVUM3ZTN2lUbVhtV0xuWVQtMVI1Y3k1b25Yd2ZPYzVzbHQwck9lTnpxZGUtRUVwSzdTT2htRFNvN2tIRUl0Q1g2OWVvWDhIWEJBcFctNmdiTjR4d0ZkdmRxcFBxTEhuWGZCNjV3V0d3?oc=5"
-  },
-  {
-   "titel": "Nach neun Jahren: Yorisa in Winterhude verabschiedet sich",
-   "quelle": "Genuss-Guide Hamburg",
-   "datum": "2026-12-28T13:21:13+00:00",
-   "o": "Hamburg",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CQVR5a0tLWFRoZjc1V3FTeWs0d2x2Wjhqa1hzZThxY0l3Y2ZodDlGSWRueFRQd196TkRjdEZnNGxWbkIxYlQ0b3cyOVY5bkZFSk9xM21Na24zWkdUYldaVFlmSlcxUnNLRG41S29IaWRoZk5idmlJS2NUZkM?oc=5"
-  },
-  {
-   "titel": "Historischer Kalender Meißen 2027 – Straßenbahn, Elbfischer und Weinfest",
-   "quelle": "Sächsische Zeitung",
-   "datum": "2026-12-28T13:08:52+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN0tuQklDV0hqNExETnk1QXNoRTh1QUxoZnNLRDNJVS1oYTFtT00xSkg1NnVma2dObmM2emR5d05OVDF5bDR4M1RXMzNvRHkzTjNQNU5IY1Q1Z1RiNHpscDlmRldKZkJSREhqV0RyVjVNSzlLQk5LMTBkNXMxZzdhN1VMZXBFd2V3YVFTZUpZOGppNzNXWEVNRlNJV2t6WUxXY3VKLUR6RjRtVUJVMkprZzBMcXgtdFdRSnpENW1PYVN0M3ZMMFphRVhnMk90SE1PMXhWbE14Z1hKbXlXdXJuWjVpWmdNaHptdzB0ZjFB0gGKAkFVX3lxTFBEdjEydVF6dmg4cmNsUnlqaXdJU0dfR0tfaU9aYTA4ZzhQeWxlRnVPVGdKMmdtVGt3MUV3aWw5dXRWUVpQZ2NzbmV5YktTb3JFSzVvN2ROQ2lnelJ1b2poMDl0dzNndTF1NVExNlpRcDlYcFZsVEJDWmNrNDNIYVJqYjFsZFhGVE0tMFB4cklFQmNVS2hLdGJmNVlFOUlUb3dsSnRMZHZzTTgxNWw5eDc2dXJTdDNyWG8wZ0xHa01UdThEaGdqa1RBSS1ObFM4V3JHR1hjUGwyZk1PUU1KSU42eWpWclpDWDRmdHdLenFFMzdQQlNVTFE0TFJuQnBfaUsxTnZVV1p4XzNR?oc=5"
   }
  ]
 }
